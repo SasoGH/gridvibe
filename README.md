@@ -42,7 +42,7 @@
 | --- | --- | --- | --- | --- |
 | ![GridVibe launcher with terminal count, layout, connection, and per-terminal setup controls](docs/images/screenshots/launcher.png) | ![Eight agent panes side by side in one workspace](docs/images/screenshots/Agents.png) | ![GridVibe workspace with the agent sidebar, two agent panes, and a file explorer with the Git sidebar](docs/images/screenshots/workspace.png) | ![Browser preview pane showing a local web app beside three agent panes](docs/images/screenshots/browser_view.png) | ![GridVibe agent dashboard showing a crew of agents and their task status](docs/images/screenshots/dashboard.png) |
 
-https://github.com/user-attachments/assets/90cc03b2-16d8-4b8b-b3a4-80630340e937
+<!-- https://github.com/user-attachments/assets/90cc03b2-16d8-4b8b-b3a4-80630340e937 -->
 
 ## Quick Start
 

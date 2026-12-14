@@ -5226,8 +5226,9 @@
     }
 
     async function redrawAttachedTerminals(indices, { forceResize = false, isCurrent = null } = {}) {
+        // Attached explorer panes have no xterm to redraw.
         const uniqueIndices = [...new Set(indices)]
-            .filter(index => Number.isInteger(index) && terminals[index]?._attached);
+            .filter(index => Number.isInteger(index) && terminals[index]?._attached && terminals[index]?.term);
         if (uniqueIndices.length === 0) {
             return;
         }
@@ -5252,7 +5253,7 @@
 
         uniqueIndices.forEach(index => {
             const terminal = terminals[index];
-            if (!terminal?._attached) {
+            if (!terminal?._attached || !terminal.term) {
                 return;
             }
 

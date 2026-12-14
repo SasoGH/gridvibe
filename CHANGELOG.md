@@ -4,6 +4,8 @@ All notable changes to GridVibe will be documented in this file.
 
 ## Unreleased
 
+- **(fix) Terminals beside a file explorer redraw straight away after a resize.** Switching the surface mode or dragging a divider redraws every attached pane, but an attached explorer has no terminal to redraw, so the pass stopped there with a console error and the panes after it waited for the later background fit. `redrawAttachedTerminals()` in `web/static/js/terminals.js` now passes over panes without a terminal. The README's demo video is also commented out.
+
 - **(other) Agent icons are GridVibe's own two-letter tiles instead of the providers' logos.** The pane headers, Agent Dashboard, relaunch menu and Startup Mode list showed each provider's logo and exact brand colour. All eight agents now wear an original tile (CC, CX, CP, GR, OC, KL, KM, HE), the same set DAWXE uses, and their names take a shade tuned for each theme, so the white and black patches behind some names are gone. Agent names are unchanged, since they only identify the CLI a pane runs. The rule lives in [UI and styling](docs/engineering_contracts.md#ui-and-styling).
 
   **README.** The screenshots are retaken with the new tiles on a demo project, and a closing disclaimer says that GridVibe includes no agent CLI, licence, account or subscription and is not affiliated with their providers.
