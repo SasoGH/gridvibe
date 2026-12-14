@@ -1,6 +1,10 @@
 > [!WARNING]
-> **GridVibe is no longer maintained.** Its successor, **DAWXE**, is available for Windows 10 & 11.
-> Get it from the [DAWXE page on GitHub](https://github.com/SasoGH/DAWXE.Releases).
+>
+> ## GridVibe is no longer maintained
+>
+> **DAWXE** is GridVibe’s successor for Windows 10 and 11.
+>
+> # [Download DAWXE on GitHub](https://github.com/SasoGH/DAWXE.Releases)
 
 <h1 align="center">GridVibe</h1>
 
