@@ -55,12 +55,13 @@
        which has to stay translucent or it hides the highlighted text beneath
        it) can mix one without a palette literal of its own. */
     --gv-accent-rgb: 0, 217, 255;
-    --gv-agent-claude: #D97757;
-    --gv-agent-copilot: #8534F3;
-    --gv-agent-kimi: #007CFF;
-    --gv-agent-opencode: #131010;
+    /* Agent name shades, one per theme, each legible on its own surfaces. */
+    --gv-agent-claude: #DE896D;
+    --gv-agent-copilot: #B787F8;
+    --gv-agent-kimi: #47A1FF;
+    --gv-agent-opencode: #B3B0B0;
     --gv-agent-codex: #FFFFFF;
-    --gv-agent-grok: #808080;
+    --gv-agent-grok: #9E9E9E;
     --gv-agent-kilo: #F4ED14;
     --gv-agent-hermes: #FFD700;
     --gv-success: #22c55e;
@@ -134,6 +135,14 @@
     --gv-accent-hover: #0e7490;
     --gv-accent-soft: rgba(8, 145, 178, 0.14);
     --gv-accent-rgb: 8, 127, 155;
+    --gv-agent-claude: #894B37;
+    --gv-agent-copilot: #712CCF;
+    --gv-agent-kimi: #0058B5;
+    --gv-agent-opencode: #131010;
+    --gv-agent-codex: #49525B;
+    --gv-agent-grok: #5C5C5C;
+    --gv-agent-kilo: #625F08;
+    --gv-agent-hermes: #6B5A00;
     --gv-success: #047857;
     --gv-success-hover: #059669;
     --gv-danger: #dc2626;

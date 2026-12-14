@@ -4,6 +4,10 @@ All notable changes to GridVibe will be documented in this file.
 
 ## Unreleased
 
+- **(other) Agent icons are GridVibe's own two-letter tiles instead of the providers' logos.** The pane headers, Agent Dashboard, relaunch menu and Startup Mode list showed each provider's logo and exact brand colour. All eight agents now wear an original tile (CC, CX, CP, GR, OC, KL, KM, HE), the same set DAWXE uses, and their names take a shade tuned for each theme, so the white and black patches behind some names are gone. Agent names are unchanged, since they only identify the CLI a pane runs. The rule lives in [UI and styling](docs/engineering_contracts.md#ui-and-styling).
+
+  **README.** The screenshots are retaken with the new tiles on a demo project, and a closing disclaimer says that GridVibe includes no agent CLI, licence, account or subscription and is not affiliated with their providers.
+
 - **(fix) OpenCode v2 panes connect to GridVibe MCP with their own identity.** MCP launches now use a private OpenCode server through `--standalone`, so the current pane's config and environment are loaded instead of the shared background service's stale token. The existing legacy MCP JSON is converted by OpenCode when loaded. Local and SSH launches follow the same rule; see the [MCP reference](gridvibe_mcp/README.md#which-clis-can-be-handed-the-sidecar).
 
 ## 1.16.0 - 2026-10-13

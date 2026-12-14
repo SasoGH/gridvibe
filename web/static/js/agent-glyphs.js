@@ -1,6 +1,7 @@
-/* Shared agent artwork for terminal headers and the dashboard. Assets are
-   bundled locally; unknown/custom agents retain the terminal SVG fallback.
-   Brand colors live in tokens.css and are applied by agent-brand.css. */
+/* Shared agent marks for terminal headers and the dashboard: original
+   two-letter tiles, never a provider's logo. Assets are bundled locally;
+   unknown/custom agents retain the terminal SVG fallback. Name shades live in
+   tokens.css and are applied by agent-brand.css. */
 (function (root, factory) {
     const api = factory();
     if (typeof module === 'object' && module.exports) module.exports = api;

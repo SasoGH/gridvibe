@@ -1701,8 +1701,7 @@ unless the task explicitly changes this contract.
 - **A crew card names its pane and task on separate rows.** Its top row holds
   the activity mark, agent icon and terminal title, using `dashboardPaneTitle()`
   and the same display-title rule as the pane header. The title uses the agent
-  colour and contrast treatment from `agent-brand.css`, keeping exact brand
-  foregrounds legible in both themes. The second row is the worker link's
+  shade from `agent-brand.css`, which is legible in both themes. The second row is the worker link's
   `label`, or `dashboardPaneLine()` when no label was supplied; an orchestrator
   without an incoming link also uses its chat line. Both rows ellipsise within
   the card. Task labels belong to their current round and are never inherited
@@ -2764,13 +2763,14 @@ in `README.md`; state the rules a change has to keep.
   window and the dashboard. The palette's order is load-bearing — it is what the
   group-id hash indexes — so a hue is replaced in place and never reordered, and
   the hash itself never changes. A glyph is emitted with its registry key on the
-  wrapper for the stylesheet to tint. Known agents use the supplied SVG artwork
-  in `docs/images/agent/` through local `<img>` elements; unknown agents fall
-  back to the shared terminal SVG. Brand colors live in `tokens.css` and
+  wrapper for the stylesheet to tint. Known agents use the original two-letter
+  tiles in `docs/images/agent/` through local `<img>` elements, never a
+  provider's logo; unknown agents fall back to the shared terminal SVG. Agent
+  name shades live in `tokens.css`, one per theme, and
   `agent-brand.css` applies them to terminal titles, dashboard names, the
-  relaunch menu's agent rows and the launcher's Startup Mode picker. Exact
-  foregrounds are retained in both themes, with contrasting backgrounds for
-  white/yellow names on light surfaces and near-black OpenCode names. Runtime
+  relaunch menu's agent rows and the launcher's Startup Mode picker. Each
+  shade is legible on its own theme's surfaces, so names and tiles need no
+  contrasting background. Runtime
   agent changes update both the title's brand key and its icon in place.
 - An agent is named the same way wherever it can be chosen. The relaunch
   menu's agent rows and the launcher's Startup Mode rows wear

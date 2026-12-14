@@ -8,28 +8,11 @@
 [data-agent="kimi"] { --agent-brand: var(--gv-agent-kimi); }
 [data-agent="hermes"] { --agent-brand: var(--gv-agent-hermes); }
 
-/* Keep exact brand foregrounds legible on either host-page palette. */
-[data-agent="opencode"] { --agent-brand-ground: var(--gv-agent-codex); }
-[data-theme="light"] [data-agent="codex"],
-[data-theme="light"] [data-agent="kilo"],
-[data-theme="light"] [data-agent="hermes"] {
-    --agent-brand-ground: var(--gv-agent-opencode);
-}
-
-/* Agent names share their pane header's foreground and contrast treatment. */
+/* Agent names share their pane header's shade. */
 .pane-shell-menu-item[data-agent] .pane-shell-menu-label,
 .dash-crew-node[data-agent] .dash-crew-name,
 .startup-mode-name[data-agent] {
     color: var(--agent-brand, inherit);
-}
-
-.terminal-name[data-agent],
-.pane-shell-menu-item[data-agent] .pane-shell-menu-label,
-.dash-crew-node[data-agent] .dash-crew-name,
-.startup-mode-name[data-agent] {
-    background: var(--agent-brand-ground, transparent);
-    border-radius: calc(var(--gv-radius-s) / 2);
-    padding-inline: 3px;
 }
 
 .dash-agent-glyph {
@@ -37,12 +20,4 @@
     width: 18px;
     height: 18px;
     object-fit: contain;
-}
-
-/* These assets also need contrast in the terminal's unboxed icon slot. */
-[data-theme="light"] img.dash-agent-glyph:is(
-    [src$="/openai.svg"], [src$="/kilocode.svg"], [src$="/hermes.svg"]
-) {
-    background: var(--gv-agent-opencode);
-    border-radius: calc(var(--gv-radius-s) / 2);
 }

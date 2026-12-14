@@ -40,7 +40,7 @@
 
 | Launcher | Agents| Terminal Workspace | Browser | Agents Dashboard |
 | --- | --- | --- | --- | --- |
-| ![GridVibe launcher with terminal count, layout, connection, and per-terminal setup controls](docs/images/screenshots/launcher.png) | ![Preset agent setup from a saved configuration](docs/images/screenshots/Agents.png) | ![GridVibe terminal workspace showing a four-pane SSH session group](docs/images/screenshots/workspace.png) | ![GridVibe app browser terminal mode with tabs](docs/images/screenshots/browser_view.png) | ![GridVibe agent dashboard for agent work overview](docs/images/screenshots/dashboard.png) |
+| ![GridVibe launcher with terminal count, layout, connection, and per-terminal setup controls](docs/images/screenshots/launcher.png) | ![Eight agent panes side by side in one workspace](docs/images/screenshots/Agents.png) | ![GridVibe workspace with the agent sidebar, two agent panes, and a file explorer with the Git sidebar](docs/images/screenshots/workspace.png) | ![Browser preview pane showing a local web app beside three agent panes](docs/images/screenshots/browser_view.png) | ![GridVibe agent dashboard showing a crew of agents and their task status](docs/images/screenshots/dashboard.png) |
 
 https://github.com/user-attachments/assets/90cc03b2-16d8-4b8b-b3a4-80630340e937
 
@@ -337,3 +337,9 @@ State files are written atomically with a `.bak` backup, and a damaged one is se
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+
+## Disclaimer
+
+GridVibe does not include, distribute, or license any agent CLI. It only starts the tools you install yourself, and it provides no accounts, subscriptions, API keys, or usage for them. Each agent is covered by its own provider's licence, terms, and pricing.
+
+Claude Code, OpenAI, Codex, GitHub Copilot, xAI, Grok, OpenCode, Kilo, Kimi, and Hermes are trademarks of their respective owners, and their names are used here only to identify the tools. GridVibe is an independent project and is not affiliated with, endorsed by, or sponsored by any of them. The screenshots show demo sessions, not real agent output.
