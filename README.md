@@ -5,6 +5,8 @@
 > **DAWXE** is GridVibe’s successor for Windows 10 and 11.
 >
 > # [Download DAWXE on GitHub](https://github.com/SasoGH/DAWXE.Releases)
+>
+> Or [try the demos in your browser](https://get.dawxe.workers.dev/) on the DAWXE website.
 
 <h1 align="center">GridVibe</h1>
 
