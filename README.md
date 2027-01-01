@@ -6,7 +6,7 @@
 >
 > # [Download DAWXE on GitHub](https://github.com/SasoGH/DAWXE.Releases)
 >
-> Or [try the demos in your browser](https://get.dawxe.workers.dev/) on the DAWXE website.
+> Or [try the demos in your browser](https://dawxe.si/) on the DAWXE website.
 
 <h1 align="center">GridVibe</h1>
 
